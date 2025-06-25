@@ -1,7 +1,20 @@
-To be honest this was a way less embarrassing experience that I imagined. The thought of me who has coded before doing hello world again upset me because of course I know how to display some simple string but do I know how IDE actually turns my code into something? Do I know what an IDE is or .Net or even really what a variable is under the hood? All things I did not know beforehand and was the main source of my constant struggles coding and over reliance on youtube videos, wikis and asking chatgpt mind numbing questions such as "why wont this method work?". I simply lacked the fundamental knowledge of programming and thought jumping in while watching some tutorials will make me get it like how my experience with unreal blueprints panned out (which ironically now shows I barely understood those simple nodes I was using). 
+To be honest this was a way less embarrassing experience than I imagined. The thought of me — someone who has coded before — doing "Hello, World" again upset me. Like, of course I know how to display a simple string… but do I know how the IDE actually turns my code into something that runs? Do I really understand what an IDE is, what .NET is, or even what a variable really means under the hood?
 
-(below will mostly serve as notes and my experience all logs will function like this and although may seem repetitive or useless for an experienced programmer please keep in mind the primary objective of this blog is for my studying:) )  
+All things I didn’t know beforehand. And that was the real root of why I struggled so much with coding. I relied way too much on YouTube videos, wikis, and asking ChatGPT mind-numbing questions like “why won’t this method work?” I simply lacked the core fundamentals of programming, and I thought jumping in while watching tutorials would somehow just work — kind of like my experience with Unreal Blueprints (which, looking back, just proves I barely understood the nodes I was dragging around).
 
-For starters .Net and an IDE. .Net is a framework that c# runs on I like to describe it like a game engine, as it gives the user tools such as the BCL (Base Class Library) which gives the IDE being used tons of preinstalled methods and classes such as "System" which can be used for the "WriteLine" method. An IDE is an Integrated Development Environment and this application serves similar to how images are altered or created in photoshop it merely serves as an app to program translating your c# code into CIL (Common Intermediate Language) that your cpu can read and then .Net runs the executable. Although an IDE is not actually needed since you can code in the notes app it is not recommended since you would be missing out on those features .Net has with an IDE such as useful tools needed for debugging. 
+(below will mostly serve as notes and my experience — all logs will function like this. and although they may seem repetitive or useless to an experienced programmer, please keep in mind: the primary objective of this blog is for my studying)
 
-Next it syntax which is like Grammar for code. A literal is something that has a value usually a variable like a string, "Hello, world" is a string literal for an example. Next is an identifier or "names" which is basically something that refers to an already existing piece of code, a method is a good example of an identifier.  
+for starters: .NET and an IDE.
+
+.NET is a framework that C# runs on. I like to think of it like a game engine — it gives me tools to build stuff. One of those tools is the BCL (Base Class Library) which basically gives the IDE a ton of built-in classes and methods like System, which is used when calling methods like WriteLine().
+
+an IDE (Integrated Development Environment) is just an app for writing code — kind of like how Photoshop is used to edit photos, the IDE is used to “edit” and write programs. It translates your C# code into CIL (Common Intermediate Language), which then gets executed by the .NET runtime (specifically the CLR, or Common Language Runtime), which turns it into machine code that the CPU understands.
+
+technically, I could write my code in Notepad if I wanted, but I’d lose all the helpful stuff — like syntax highlighting, autocomplete, error detection, and especially debugging tools. so yeah… not recommended.
+
+next up is syntax, which is like grammar for code.
+
+a literal is something with an actual value — like "Hello, World" is a string literal. it's not a variable, just a raw value written in the code.
+
+an identifier is just a name that points to something else — like a method, variable, class, etc. in Console.WriteLine(), the WriteLine part is an identifier referring to the method that prints stuff to the console.
+
